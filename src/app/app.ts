@@ -18,7 +18,7 @@ import { LokaleNavigationService } from './service/lokale-navigation.service';
     <div class="d-flex flex-column min-vh-100">
       <app-header-component [navItems]="this.navItems" [homeItem]="this.homeItem" />
        
-      <div class="flex-grow-1 d-flex flex-column">
+      <div class="flex-grow-1">
         <router-outlet id="content-bereich" />
         <app-lokale-navigation />
       </div>
